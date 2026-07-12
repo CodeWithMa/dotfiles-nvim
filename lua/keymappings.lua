@@ -42,6 +42,9 @@ map('n', '<C-h>', ':bp<CR>', options)
 -- Ctrl + c to delete buffer and switch to next
 map('n', '<C-c>', ':bdelete<CR>', options)
 
+-- leap fast navigation
+vim.keymap.set({ 'n', 'x', 'o' }, 's', '<Plug>(leap)')
+
 -- Comment all the things
 -- See https://github.com/neovim/neovim/discussions/29075#discussioncomment-10301473
 local operator_rhs = function()
